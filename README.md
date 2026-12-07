@@ -1,6 +1,6 @@
 # Car-Power-BI-Dashboard
 
-Here's a detailed README file for your Car24 Power BI Dashboard project:
+Here's a detailed README file for your Car Power BI Dashboard project:
 
 ---
 
