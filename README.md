@@ -6,7 +6,7 @@ Here's a detailed README file for your Car Power BI Dashboard project:
 
 # Car Power BI Dashboard
 
-This project involves the creation of an interactive Power BI dashboard for Car24, aimed at visualizing and analyzing vehicle sales data. The dashboard provides valuable insights into sales performance, trends, and key metrics.
+This project involves the creation of an interactive Power BI dashboard for Car, aimed at visualizing and analyzing vehicle sales data. The dashboard provides valuable insights into sales performance, trends, and key metrics.
 
 ## Table of Contents
 
